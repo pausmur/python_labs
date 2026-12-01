@@ -37,9 +37,9 @@ def write_csv(rows: Iterable[Sequence], path: str | Path,
             w.writerow(r)
 ```
 #### Тест-кейс
-<img width="363" height="41" alt="lab4 1 text" src="https://github.com/user-attachments/assets/c3e76e45-6b5e-46b5-b8ee-ab6842204f51" />
+![](../../images/lab04/lab4.1.text.png)
 
-<img width="181" height="102" alt="lab4 1 csv" src="https://github.com/user-attachments/assets/e4d2e040-a2f2-4654-840d-510e23e983dd" />
+![](../../images/lab04/lab4.1.csv.png)
 
 ## Задание 2: скрипт, читающий файли с использованием ф-ций из задания 1
 #### Скрипт читает файл, лежащий в data, нормализует текст из этого файла, токенизирует и считает частоты слов, после чего сохраняет report.csv с колонками word, count, а в консоль печатает краткое резюме. Если файл не найден или указана неверная кодировка, то через цикл except 'ловим' ошибку и принтим ее, после чего выходим из цикла try-except.
@@ -75,19 +75,19 @@ if __name__ == '__main__':
     text_report()
 ```
 #### Вывод при одном файле
-<img width="670" height="132" alt="lab4 2 text" src="https://github.com/user-attachments/assets/8300176a-2732-4680-9a50-e0c6377cfa1e" />
+![](../../images/lab04/lab4.2.text.png)
 
-<img width="160" height="73" alt="lab4 2 csv" src="https://github.com/user-attachments/assets/e1703d90-e4f9-43fd-8343-39b44494dbc3" />
+![](../../images/lab04/lab4.2.csv.png)
 
 #### Вывод при пустом файле (в report.csv остается только заголовок)
-<img width="674" height="87" alt="lab4 2 text empty" src="https://github.com/user-attachments/assets/3ea65a88-b216-46fd-8283-5acb3b655940" />
+![](../../images/lab04/lab4.2.text.empty.png)
 
-<img width="161" height="49" alt="lab4 2 csv empty" src="https://github.com/user-attachments/assets/edd2b2eb-b9e0-4e00-80d5-ad3a08ceb48b" />
+![](../../images/lab04/lab4.2.csv.empty.png)
 
 #### Вывод с кодировкой cp1251 (для вывода необходимо прописать в терминале py -m src.lab4.text_report --in data.lab04.input --encoding cp1251)
-<img width="1037" height="113" alt="lab4 2 text cp1251" src="https://github.com/user-attachments/assets/c7fbd860-80cf-4f58-b617-acd8c78781e0" />
+![](../../images/lab04/lab4.2.text.cp1251.png)
 
-<img width="162" height="47" alt="lab4 2 csv cp1251" src="https://github.com/user-attachments/assets/cae2a7d2-72aa-41bf-a3d2-b4efa675fb08" />
+![](../../images/lab04/lab4.2.csv.cp1251.png)
 
 ### Краевые случаи
 #### data/input.txt не существует - цикл try/except поймает ошибку и выведет ее в консоли

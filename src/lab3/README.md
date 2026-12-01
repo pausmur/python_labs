@@ -10,7 +10,7 @@ def normalize(text: str, *, casefold: bool = True, yo2e: bool = True) -> str:
     text_norm = ' '.join(words)
     return text_norm
 ```
-![](./images/lab03/normalize.png)
+![](../../images/lab03/normalize.png)
 
 ### Функция tokenize (приводит "нормализированный" текст к формату списка, где объект - слово)
 ```python
@@ -18,7 +18,7 @@ def tokenize(text: str) -> list[str]:
     from re import findall
     return findall(r'\w+(?:-\w+)*', text)
 ```
-![](./images/lab03/tokenize.png)
+![](../../images/lab03/tokenize.png)
 
 ### Функция count_freq (выводит словарь, где записано слово и количество его повторений, слова записаны в порядке убывания)
 ```python
@@ -32,7 +32,7 @@ def count_freq(tokens: list[str]) -> dict[str, int]:
 def top_n(freq: dict[str, int], n: int = 5) -> list[tuple[str, int]]:
     return sorted(freq.items(), key = lambda kv: (-kv[1], kv[0]))[:n]
 ```
-![](./images/lab03/freq_count+top_n.png)
+![](../../images/lab03/freq_count+top_n.png)
 
 ## Задание 2
 ### Вывод текста с применением всех функций из задания 1
@@ -54,4 +54,4 @@ print('Топ-5 слов:')
 for top in top_words:
     print(f'{top[0]} : {top[1]}')
 ```
-![](./images/lab03/text_stats)
+![](../../images/lab03/text_stats)

@@ -17,7 +17,7 @@ print(min_max([-5,-2,-9]))
 print(min_max([]))
 print(min_max([1.5,2,2.0,-3.1]))
 ```
-![](./images/lab02/arrays.min_max.png)
+![](../../images/lab02/arrays.min_max.png)
 
 ### Функция №2 - сортировка списка уникальных значений без встроенных функций sort() и sorted()
 ```python
@@ -39,7 +39,7 @@ print(unique_sorted([]))
 print(unique_sorted([-1,-1,0,2,2]))
 print(unique_sorted([1.0,1,2.5,2.5,0]))
 ```
-![](./images/lab02/arrays.unique_sorted.png)
+![](../../images/lab02/arrays.unique_sorted.png)
 
 ### Функция №3 - расплющивание списка кортежей(матрицы) с учетом значений внутри (не числа не принимаются)
 ```python
@@ -57,7 +57,7 @@ print(flatten([[1,2],(3,4,5)]))
 print(flatten([[1],[],[2,3]]))
 print(flatten([[1,2],'ab']))
 ```
-![](./images/lab02/arrays.flatten.png)
+![](../../images/lab02/arrays.flatten.png)
 
 ## Задание B
 ### Функция №1 - транспонирование матрицы с проверкой на 'рваность' матрицы
@@ -83,7 +83,7 @@ print(transpose([[1,2],[3,4]]))
 print(transpose([]))
 print(transpose([[1,2],[3]]))
 ```
-![](./images/lab02/matrix.transpose.png)
+![](../../images/lab02/matrix.transpose.png)
 
 ### Функция №2 - суммирование по строкам матрицы (с проверкой на 'рваность' матрицы)
 ```python
@@ -102,7 +102,7 @@ print(row_sums([[-1,1],[10,-10]]))
 print(row_sums([[0,0],[0,0]]))
 print(row_sums([[1,2],[3]]))
 ```
-![](./images/lab02/matrix.row_sums.png)
+![](../../images/lab02/matrix.row_sums.png)
 
 ### Функция №3 - суммирование по столбцам матрицы (с проверкой на 'рваность' матрицы)
 ```python
@@ -124,7 +124,7 @@ print(col_sums([[-1,1],[10,-10]]))
 print(col_sums([[0,0],[0,0]]))
 print(col_sums([[1,2],[3]]))
 ```
-![](./images/lab02/matrix.col_sums.png)
+![](../../images/lab02/matrix.col_sums.png)
 
 ## Задание C
 ### Получаем на вход кортеж и выдаем строку по определенному формату
@@ -152,4 +152,4 @@ print(format_record(('Петров Пётр','IKBO-12',5.0)))
 print(format_record(('Петров Пётр Петрович','IKBO-12',5.0)))
 print(format_record(('  сидорова  анна   сергеевна ', 'ABB-01', 3.999)))
 ```
-![](./images/lab02/tuples.png)
+![](../../images/lab02/tuples.png)

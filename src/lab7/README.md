@@ -157,7 +157,7 @@ if __name__ == '__main__':
 ```py -m src.lab7.check```
 
 ### Вывод в терминале:
-<img width="426" height="136" alt="check" src="https://github.com/user-attachments/assets/eea517d2-ac5b-4a84-a721-ac3bf3a019c6" />
+![](../../images/lab07/check.png)
 
 ## Задание 4 - бенчмарк
 ### Функция для записи и чтения csv файлов (чтобы помимо вывода в терминале бенчмарк сохранился в файле)
@@ -243,8 +243,8 @@ def main():
 ```py -m src.lab7.bench```
 
 ### Пример вывода в терминале:
-<img width="559" height="467" alt="bench terminal" src="https://github.com/user-attachments/assets/dae1226d-3d68-498e-85bf-e42a381667c6" />
+![](../../images/lab07/bench.terminal.png)
 
 ### Пример вывода в csv файле:
-<img width="428" height="429" alt="bench_csv" src="https://github.com/user-attachments/assets/cbcffed4-afbb-402f-b772-3402678458c5" />
+![](../../images/lab07/bench_csv.png)
 
