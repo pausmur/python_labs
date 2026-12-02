@@ -43,6 +43,7 @@ def student_age(rec, today = None):
         today = date.today()
     else:
         try:
+            if not isinstance(today,str): raise TypeError(f'Today должно быть строкой, введено {type(today)}')
             today = date.fromisoformat(today)
         except ValueError:
             raise ValueError(f'Today - некорректная дата {today}, необходимо ввести формат YYYY-MM-DD')
